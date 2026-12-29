@@ -1,28 +1,26 @@
-# Awesome Digital Twins for Cities [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Digital Twins for Cities
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [3D City Modeling & Data Standards](#3d-city-modeling-data-standards)
+- [Visualization & Rendering Engines](#visualization-rendering-engines)
+- [Urban Simulation & Analytics Engines](#urban-simulation-analytics-engines)
+- [IoT & Real-Time Sensor Integration](#iot-real-time-sensor-integration)
+  - [Sensor Networks & Telemetry](#sensor-networks-telemetry)
+  - [Open Data & API Integration](#open-data-api-integration)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of resources for urban digital twins, 3D city modeling, spatial data integration, urban simulation engines, and smart city visualization platforms.
 
 Urban digital twins integrate 3D spatial models, real-time IoT sensor streams, building information modeling (BIM), and geospatial simulation engines to model, analyze, and optimize city infrastructure and urban environments. This list is intended for urban planners, GIS specialists, smart city engineers, software developers, and spatial data architects.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [3D City Modeling & Data Standards](#3d-city-modeling--data-standards)
-- [Visualization & Rendering Engines](#visualization--rendering-engines)
-- [Urban Simulation & Analytics Engines](#urban-simulation--analytics-engines)
-- [IoT & Real-Time Sensor Integration](#iot--real-time-sensor-integration)
-  - [Sensor Networks & Telemetry](#sensor-networks--telemetry)
-  - [Open Data & API Integration](#open-data--api-integration)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## 3D City Modeling & Data Standards
 
@@ -79,4 +77,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
