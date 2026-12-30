@@ -2,13 +2,13 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
 > A curated list of resources for urban digital twins, 3D city modeling, spatial data integration, urban simulation engines, and smart city visualization platforms.
 
 Urban digital twins integrate 3D spatial models, real-time IoT sensor streams, building information modeling (BIM), and geospatial simulation engines to model, analyze, and optimize city infrastructure and urban environments. This list is intended for urban planners, GIS specialists, smart city engineers, software developers, and spatial data architects.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -64,10 +64,10 @@ Protocols, streaming backends, and spatial data brokers for connecting real-time
 
 ## Related Awesome Lists
 
-- [Awesome GIS](https://github.com/brandonhimpfen/awesome-gis) — Geographic information systems tools, spatial processing libraries, and geospatial datasets.
-- [Awesome OpenStreetMap](https://github.com/brandonhimpfen/awesome-openstreetmap) — Routing engines, mapping tools, and spatial data extractors using OpenStreetMap.
-- [Awesome IoT](https://github.com/brandonhimpfen/awesome-iot) — Internet of Things hardware blueprints, MQTT brokers, and embedded communication libraries.
-- [Awesome Sustainability](https://github.com/brandonhimpfen/awesome-sustainability) — Open projects, frameworks, and datasets targeting environmental sustainability and smart resource usage.
+- [Awesome GIS](https://github.com/awelist/awesome-gis) — Geographic information systems tools, spatial processing libraries, and geospatial datasets.
+- [Awesome OpenStreetMap](https://github.com/awelist/awesome-openstreetmap) — Routing engines, mapping tools, and spatial data extractors using OpenStreetMap.
+- [Awesome IoT](https://github.com/awelist/awesome-iot) — Internet of Things hardware blueprints, MQTT brokers, and embedded communication libraries.
+- [Awesome Sustainability](https://github.com/awelist/awesome-sustainability) — Open projects, frameworks, and datasets targeting environmental sustainability and smart resource usage.
 
 ## Contribute
 
